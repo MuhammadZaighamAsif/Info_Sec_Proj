@@ -1,0 +1,29 @@
+# Environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+.vscode/
+.claude/
+.env
+
+# Datasets, trained models and scan history (large, local or private)
+data/
+models/
+*.joblib
+*.db
+
+# Documents kept off GitHub (some contain names and roll numbers)
+*.pdf
+*.docx
+FINAL_REPORT.md
+PROJECT_GUIDE.md
+RESULTS.md
+DEMO.md
+
+# Local helpers for splitting the first upload
+team_parts/
+PUSH_GUIDE.md
+
+# Raw run output; the saved metrics and summaries are kept
+reports/**/*.log
+reports/test_results.txt
