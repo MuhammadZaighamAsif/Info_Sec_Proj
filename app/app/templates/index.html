@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PhishGuard</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main>
+    <h1>PhishGuard</h1>
+    <p>Paste a link to estimate its phishing risk. The link is never opened.</p>
+    <form id="scan-form">
+      <label for="url">Link to check</label>
+      <input id="url" type="text" maxlength="2048" autocomplete="off"
+             placeholder="https://example.com/page" required>
+      <button type="submit">Check link</button>
+    </form>
+    <p id="error" role="alert" hidden></p>
+    <section id="result" aria-live="polite" hidden>
+      <h2 id="level"></h2>
+      <p id="checked"></p>
+      <p id="score"></p>
+      <h3>Warning signs found</h3>
+      <ul id="warnings"></ul>
+      <p id="note"></p>
+    </section>
+    <section id="history" hidden>
+      <h3>Recent scans</h3>
+      <p>Saved on this computer: website names only, not full links.</p>
+      <ul id="history-list"></ul>
+      <button id="clear-history" type="button">Clear history</button>
+    </section>
+  </main>
+  <script src="/static/script.js"></script>
+</body>
+</html>
