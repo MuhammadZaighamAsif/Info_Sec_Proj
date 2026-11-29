@@ -1,0 +1,77 @@
+{
+  "logistic_regression": {
+    "high_threshold": 0.6225033353334909,
+    "medium_threshold": 0.22938825369479923,
+    "validation_high": {
+      "precision": 0.9841,
+      "recall": 0.9315,
+      "f1": 0.9571,
+      "false_positive_rate": 0.01,
+      "confusion_matrix": {
+        "tn": 20054,
+        "fp": 202,
+        "fn": 921,
+        "tp": 12528
+      }
+    },
+    "validation_medium": {
+      "precision": 0.931,
+      "recall": 0.9659,
+      "f1": 0.9481,
+      "false_positive_rate": 0.0475,
+      "confusion_matrix": {
+        "tn": 19294,
+        "fp": 962,
+        "fn": 459,
+        "tp": 12990
+      }
+    }
+  },
+  "random_forest": {
+    "high_threshold": 0.5110094217280499,
+    "medium_threshold": 0.1742689578090387,
+    "validation_high": {
+      "precision": 0.9845,
+      "recall": 0.9512,
+      "f1": 0.9676,
+      "false_positive_rate": 0.0099,
+      "confusion_matrix": {
+        "tn": 20055,
+        "fp": 201,
+        "fn": 656,
+        "tp": 12793
+      }
+    },
+    "validation_medium": {
+      "precision": 0.9315,
+      "recall": 0.9694,
+      "f1": 0.9501,
+      "false_positive_rate": 0.0473,
+      "confusion_matrix": {
+        "tn": 19298,
+        "fp": 958,
+        "fn": 412,
+        "tp": 13037
+      }
+    }
+  },
+  "chosen_model": "random_forest",
+  "features": [
+    "url_length",
+    "host_length",
+    "path_length",
+    "query_length",
+    "num_subdomains",
+    "is_ip",
+    "uses_https",
+    "num_dots",
+    "num_hyphens",
+    "num_digits",
+    "digit_ratio",
+    "has_at",
+    "num_percent",
+    "num_params",
+    "has_punycode",
+    "num_keywords"
+  ]
+}

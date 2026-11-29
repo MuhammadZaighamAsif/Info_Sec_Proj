@@ -1,0 +1,7 @@
+Recorded 2026-11-29 03:01, before the test set or external test was scored.
+- Training data: PhiUSIIL + commoncrawl (dataset2.csv). External URLs removed from it.
+- Features: all 16 (best validation recall at the 1% FPR threshold: 0.7215,
+  against 0.4341 without HTTPS/path length and 0.1925 hostname only).
+- Model: Random Forest. Thresholds: set on validation for FPR <= 1% and <= 5%.
+- Warning rules: updated using validation data.
+- Nothing above will be changed because of the final results.
