@@ -1,0 +1,13 @@
+Usable URLs: 235362, skipped as invalid: 8
+rule              legit %  phishing %
+is_ip                0.00        0.79
+has_punycode         0.00        0.14
+has_at               0.00        1.13
+num_subdomains       0.00        3.29
+url_length           0.00        8.30
+num_hyphens          0.01        3.84
+digit_ratio          0.55       12.49
+num_percent          0.00        0.46
+num_keywords         0.07        8.07
+uses_https           0.00       53.71
+no rule fired       99.36       29.60

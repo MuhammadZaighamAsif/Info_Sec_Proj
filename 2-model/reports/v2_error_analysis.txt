@@ -1,0 +1,34 @@
+Removed 67 URLs that are in the external test
+Usable URLs: 360972, skipped as invalid: 31
+
+Validation, High threshold. Share of each group with a trait (%)
+                           correct legitimate  false positive  caught phishing  missed phishing
+has a path                               35.2            44.8             20.3             63.2
+has a query                              14.1             3.2              5.4             11.2
+has a subdomain                          11.1            51.6             27.1             26.5
+not HTTPS                                 4.9            29.8             56.7             13.7
+longer than 75 characters                13.6             5.6              6.2             11.1
+has a keyword                             2.1             1.2              9.0              7.5
+
+Number of URLs in each group, by source
+             correct legitimate  false positive  caught phishing  missed phishing
+commoncrawl               13259             275             2494             2143
+phiusiil                  20397              64            10522             2881
+
+Random Forest impurity-based feature importance (training data)
+uses_https        0.268
+host_length       0.154
+num_dots          0.113
+path_length       0.108
+url_length        0.081
+digit_ratio       0.068
+num_hyphens       0.057
+num_digits        0.056
+num_subdomains    0.043
+query_length      0.016
+num_keywords      0.012
+num_params        0.011
+num_percent       0.007
+has_at            0.005
+is_ip             0.001
+has_punycode      0.000

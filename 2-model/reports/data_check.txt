@@ -1,0 +1,20 @@
+Rows: 235795
+
+Labels (1 = legitimate, 0 = phishing):
+label
+1    134850
+0    100945
+Name: count, dtype: int64
+
+Missing URL/label: 0
+Duplicate URLs: 425
+URLs with both labels: 0
+Unreadable URLs: 0
+
+URL shape by label (share of rows; length is the average):
+label           0       1
+https       0.487   1.000
+www         0.414   1.000
+has_path    0.272   0.000
+has_query   0.060   0.000
+length     46.239  27.229
